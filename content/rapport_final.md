@@ -24,6 +24,7 @@ Les trois variables expliquées sont : les retraits totaux, publics et privés. 
 
 ### **3.1 Répartition observée**
 L'analyse exploratoire montre que les retraits sont répartis de manière inégale dans la ville. Environ 56 % des cellules ne présentent aucun retrait, cela souligne la concentration spatiale du phénomène. Au total, 4 934 retraits sont comptabilisés, dont 2 211 sur des installations publiques et 2 723 sur des bâtiments privés (Fig. 1). La maille de 100 m est conservée, car la loi binomiale négative peut représenter des comptages comportant beaucoup de zéros, et une classification présence/absence perdrait l’information sur l’intensité.
+
 <img width="465" height="179" alt="image" src="https://github.com/user-attachments/assets/a5938b65-7a0b-4551-bfb2-5a63e6fa3634" />
 
 *Fig. 1. Retraits observés par cellule de 100 m, 2023–2026 (échelle plafonnée au 99e centile).*
@@ -39,6 +40,7 @@ Les caractéristiques urbaines expliquent en partie la répartition. Pour le tot
 
 ### **3.3 Variables associées aux retraits (H1 et H2)**
 Les effets sont exprimés en rapport de comptages attendus pour une hausse d’un écart-type (Fig. 2). Pour le total, la proximité du Rhin se distingue (0,63 pour la distance), de même que la population (1,47), la longueur des routes (1,41) et les emplois (1,30). Les retraits publics sont liés au Rhin (0,48), aux routes (1,52), aux emplois (1,29) et aux arrêts (0,78 pour la distance). Les retraits privés sont surtout liés à la population (2,87), aux emplois (1,74), à la part bâtie (1,50) et aux routes (1,30).
+
 <img width="454" height="111" alt="image" src="https://github.com/user-attachments/assets/b738a729-ed1d-4f9a-8df0-23f1c095a27e" />
 
 *Fig. 2. Effets des variables et intervalles de confiance à 95 % (axe logarithmique ; 1 = aucun effet). D_ : distance ; NB_COMM : commerces ; L_ROUTES : longueur des routes ; PART_BATI : part bâtie ; POP : population.*
@@ -48,12 +50,14 @@ H2 est globalement confirmée. Le public suit surtout les infrastructures et les
 
 ### **3.4 Résidus (H3)**
 Les résidus (observé – prédit, Fig. 3) sont en moyenne positifs à Matthäus (+4,2 retraits par cellule), Altstadt Kleinbasel (+4,1), Altstadt Grossbasel (+2,2), Am Ring (+1,9) et Gotthelf (+1,5). Ils sont négatifs à Breite (−1,9), Klybeck (−1,3), Kleinhüningen (−1,1), Clara (−1,1) et Hirzbrunnen (−1,0). Ces écarts peuvent traduire des différences de signalement, de surveillance ou de pratiques de retrait, mais aussi de production de graffitis ou des variables manquantes. L’hypothèse H3 est donc explorée mais ne peut pas être confirmée seulement à partir des résidus.
+
 <img width="454" height="174" alt="image" src="https://github.com/user-attachments/assets/1be5c7b2-5127-415a-aee7-916bd22b910b" />
 
 *Fig. 3. Résidus de la régression binomiale négative par cellule (échelle plafonnée au 98e centile de leur valeur absolue).*
 
 ### **3.5 Prédictions et incertitudes**
 La Fig. 4 présente les retraits attendus et la borne haute d’un intervalle de prédiction à 90 %, tiré de la loi binomiale négative. Ce type d’intervalle est choisi parce que l’intérêt porte sur le nombre de retraits de chaque cellule. La valeur observée s’y trouve dans 96 % des cellules (total et public) et 97 % (privé) : les intervalles sont un peu trop larges. Ils n’incluent pas l’incertitude sur les coefficients.
+
 <img width="454" height="250" alt="image" src="https://github.com/user-attachments/assets/637d90e6-e209-482a-835a-96eb02544776" />
 
 *Fig. 4. Retraits totaux attendus (gauche) et borne haute de l’intervalle de prédiction à 90 % (droite), en retraits par cellule de 100 m.*
@@ -70,8 +74,8 @@ En outre, les données décrivent les retraits et non l’ensemble des graffitis
 | [Sprayereien](https://opendata.swiss/de/dataset/sprayereien) | Canton de Bâle-Ville | points, 50 m | 4326 | 28.10.2026 |
 | [swissBOUNDARIES3D](https://www.swisstopo.admin.ch/de/landschaftsmodell-swissboundaries3d#swissBOUNDARIES3D---Download) | swisstopo | polygones | 2056 | 05.11.2026 |
 | [OpenStreetMap](https://download.geofabrik.de/europe/switzerland/index.html) | Geofabrik | points, lignes, polygones | 4326 | 05.11.2026 |
-| STATPOP 2025 | OFS | table, 100 m | 2056 | 05.11.2026 |
-| STATENT 2024 | OFS | table, 100 m | 2056 | 05.11.2026 |
+| [ STATPOP 2025](https://data.geo.admin.ch/ch.bfs.statistik-bevoelkerung_haushalte/statistik-bevoelkerung_haushalte_2025/statistik-bevoelkerung_haushalte_2025_gmde_2056.csv ) | OFS | table, 100 m | 2056 | 05.11.2026 |
+| [STATENT 2024](https://data.geo.admin.ch/ch.bfs.betriebszaehlungen/betriebszaehlungen_2024/betriebszaehlungen_2024_ha_2056.csv ) | OFS | table, 100 m | 2056 | 05.11.2026 |
 | [Wohnviertel](https://data.bs.ch/explore/assets/100042/export/) | Statistisches Amt BS | polygones | 4326 | 05.11.2026 |
 
 *Projet empaqueté (GeoPackage, notebook, modèle, README et environnement) : [lien OneDrive à ajouter]*
