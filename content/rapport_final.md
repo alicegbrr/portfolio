@@ -90,10 +90,12 @@ En outre, les données décrivent les retraits et non l’ensemble des graffitis
 *Projet empaqueté (GeoPackage, notebook, modèle, README et environnement) : [lien OneDrive](https://unils-my.sharepoint.com/:u:/r/personal/alice_gerber_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falice%5Fgerber%5Funil%5Fch%2FDocuments%2Fprojet%5Fgraffitis%5Fbale%5Falice%5FGerber%2Fgerber%5Falice%5Fprojet%2Ezip&parent=%2Fpersonal%2Falice%5Fgerber%5Funil%5Fch%2FDocuments%2Fprojet%5Fgraffitis%5Fbale%5Falice%5FGerber&share=cQojZ4X6STcnRIVsyB4dtMXjEgUDqzHm%2DICBs3UiyaUImqIjsg)*
 
 ## **Annexe - Schéma de la chaîne de pré-traitement**
-*Annexe A1. Chaîne de pré-traitement QGIS (Modeleur graphique). Les étapes ajoutées après l'étape 1 sont intégrées : filtre du Rhin par `osm_id`, rattachement des cellules au quartier le plus proche, calcul des distances (gare, arrêt, Rhin) et jointure des données OFS. Le détail des paramètres figure dans le modèle `pretraitements_graffitis.model3` du projet empaqueté.*
+<img width="2000" height="1125" alt="schéma_graffitis_bale_page-0001" src="https://github.com/user-attachments/assets/2139107d-6f19-476a-9fb8-2c11600d94c6" />
 
-Le schéma complet est disponible au format PDF : 
-[schéma_graffitis_bale.pdf](https://github.com/user-attachments/files/37056964/schema_graffitis_bale.pdf)
+*Fig. A1. Chaîne de pré-traitement QGIS (Modeleur graphique). Les étapes
+ajoutées après l'étape 1 sont intégrées : filtre du Rhin par `osm_id`,
+rattachement des cellules au quartier le plus proche, calcul des distances
+(gare, arrêt, Rhin) et jointure des données OFS. Le détail des paramètres
+figure dans le modèle `pretraitements_graffitis.model3` du projet empaqueté.*
 
-
-
+[Version PDF du schéma](https://github.com/user-attachments/files/37056964/schema_graffitis_bale.pdf)
