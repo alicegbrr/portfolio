@@ -5,7 +5,6 @@
 ## **1. Contexte et objectifs**
 Les graffitis sont une forme d’expression visuelle qui s’implante dans l’espace urbain de manière inégale. Les graffitis illégaux entrent en tension avec les autorités publiques qui appliquent des politiques répressives et d’effacement. Leur retrait peut dépendre des caractéristiques des lieux (centralité, fréquentation, fonction urbaine) et peut également refléter des différences dans les pratiques de signalement et de contrôle de l’espace public et privé. 
 Ce projet étudie la répartition spatiale des retraits de graffitis dans la commune de Bâle. La question de recherche est la suivante : **dans quelle mesure la densité de retraits de graffitis sur les installations publiques et les bâtiments privés est-elle expliquée par la centralité, la fréquentation et la fonction urbaine des lieux, et que révèlent les écarts au modèle sur la manière dont le contrôle s'exerce dans l'espace urbain ?**
-[schéma_graffitis_bale.pdf](https://github.com/user-attachments/files/37056957/schema_graffitis_bale.pdf)
 
 Les hypothèses ci-dessous ont été ajustées après l'analyse exploratoire des géodonnées. Elles intègrent les résultats obtenus sur les effets des variables.
 - **H1** : les retraits sont plus nombreux près des lieux visibles et fréquentés, comme les gares, les arrêts et les commerces. 
