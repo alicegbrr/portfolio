@@ -78,4 +78,4 @@ En outre, les données décrivent les retraits et non l’ensemble des graffitis
 | [STATENT 2024](https://data.geo.admin.ch/ch.bfs.betriebszaehlungen/betriebszaehlungen_2024/betriebszaehlungen_2024_ha_2056.csv ) | OFS | table, 100 m | 2056 | 05.11.2026 |
 | [Wohnviertel](https://data.bs.ch/explore/assets/100042/export/) | Statistisches Amt BS | polygones | 4326 | 05.11.2026 |
 
-*Projet empaqueté (GeoPackage, notebook, modèle, README et environnement) : [lien OneDrive à ajouter]*
+*Projet empaqueté (GeoPackage, notebook, modèle, README et environnement) :[lien OneDrive à ajouter](https://unils-my.sharepoint.com/:u:/r/personal/alice_gerber_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Falice%5Fgerber%5Funil%5Fch%2FDocuments%2Fprojet%5Fgraffitis%5Fbale%5Falice%5FGerber%2Fgerber%5Falice%5Fprojet%2Ezip&parent=%2Fpersonal%2Falice%5Fgerber%5Funil%5Fch%2FDocuments%2Fprojet%5Fgraffitis%5Fbale%5Falice%5FGerber&share=cQojZ4X6STcnRIVsyB4dtMXjEgUDqzHm%2DICBs3UiyaUImqIjsg)*
