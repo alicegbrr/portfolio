@@ -1,4 +1,4 @@
-# Rapport final
+#Les retraits de graffitis à Bâle : analyse spatiale et modélisation 
 
 *Alice Gerber, projet individuel de Géoinformatique II, décembre 2026*
 
